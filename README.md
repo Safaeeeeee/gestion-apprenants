@@ -5,3 +5,4 @@ Application web TP Git et DevOps.
 - Affichage d'un message
 - Interface HTML et CSS
 - Interaction JavaScript
+- Champ de recherche
